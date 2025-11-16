@@ -106,7 +106,7 @@ def specific_word_counter():
     ssl._create_default_https_context = ssl._create_unverified_context
     
     try:
-        url = "https://qist.github.com/konrados/a1289ade329ac6f4598ebf5ee3dbcb3c"
+        url = "https://github.com/smokey7911/sonam_wangchuk_02240128_A2.git"
         
         # Fetch content from URL
         with urllib.request.urlopen(url) as response:
